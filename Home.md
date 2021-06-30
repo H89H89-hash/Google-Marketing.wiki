@@ -1,4 +1,4 @@
-# This is a Google-marketing  V.<sub>1.0</sub>
+# This is a Google-marketing  V.1.0
 
 
 
