@@ -1,1 +1,1 @@
-# This is a Google-marketing &alpha;
+# This is a Google-marketing <sup>&alpha;</sup>
